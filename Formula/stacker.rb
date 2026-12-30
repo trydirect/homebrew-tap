@@ -7,12 +7,12 @@ class Stacker < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/trydirect/stacker/releases/download/v0.3.12/stacker-v0.3.12-aarch64-darwin.tar.gz"
-      sha256 "8ea6a4ca03986e9d44c1e9f08aa4abc8d258850610224ca10034b080959aea8d"
+      url "https://github.com/trydirect/stacker/releases/download/v0.3.14/stacker-v0.3.14-aarch64-darwin.tar.gz"
+      sha256 "21bf6365601ca1e3767914c199e0090dc250cd56969ae03bc1d9ff18249a0245"
     end
     on_intel do
-      url "https://github.com/trydirect/stacker/releases/download/v0.3.12/stacker-v0.3.12-x86_64-darwin.tar.gz"
-      sha256 "0fdb994427469a1822a9a5dc6619d9cc93ce5189eb3c6c786069f27829109e04"
+      url "https://github.com/trydirect/stacker/releases/download/v0.3.14/stacker-v0.3.14-x86_64-darwin.tar.gz"
+      sha256 "138590a0a95174a047a186fa63b11e032383362e7fb84a54c98ac0feb86173af"
     end
   end
 
@@ -24,12 +24,12 @@ class Stacker < Formula
   # the published tarballs.
   on_linux do
     on_arm do
-      url "https://github.com/trydirect/stacker/releases/download/v0.3.12/stacker-v0.3.12-aarch64-linux.tar.gz"
-      sha256 "d56eeb9e4c00cc34b985793f9c35c2d6eb443d724b5e5de62be7564fe0f201c0"
+      url "https://github.com/trydirect/stacker/releases/download/v0.3.14/stacker-v0.3.14-aarch64-linux.tar.gz"
+      sha256 "9d3b06e466d09af0491eac6f8b98fd18e2206bad68cd2f60fd9662e2d4ac772c"
     end
     on_intel do
-      url "https://github.com/trydirect/stacker/releases/download/v0.3.12/stacker-v0.3.12-x86_64-linux.tar.gz"
-      sha256 "b6696dc95f91a5d1c01cb87837c1a04b48947840830fb38aa7bb9bc0d042d12e"
+      url "https://github.com/trydirect/stacker/releases/download/v0.3.14/stacker-v0.3.14-x86_64-linux.tar.gz"
+      sha256 "b88bfb127cbeaad8cdd250ebdb69b2bdd97c1c21784e3cf787bfbc40d8d6db97"
     end
   end
 
